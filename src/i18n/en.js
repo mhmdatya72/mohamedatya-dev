@@ -81,6 +81,7 @@ const en = {
     browseAll: 'Browse all projects',
     countries: { USA: 'USA', Egypt: 'Egypt', Kuwait: 'Kuwait' },
     items: [
+      { title: 'Eleman EG — Al Eman Contracting', kind: 'Corporate Website · SEO', description: 'An Arabic-first company website presenting general contracting, construction and surveying services across Egypt.', result: 'Bilingual (Arabic RTL + English) with search-friendly metadata and structured business data.' },
       { title: 'Cordiana ERP System', kind: 'Cloud ERP · SaaS', description: 'An all-in-one enterprise management platform covering Sales CRM, POS, HR & Payroll, Financial Accounting and Electronic Invoicing.', result: 'Sales, POS, HR, accounting and e-invoicing run in one secure multi-tenant platform.' },
       { title: 'Mountain Lakes Bagels', kind: 'Online Ordering · USA', description: 'An online ordering platform for a New Jersey bagel shop, with a categorized menu, cart, offers and customer accounts.', result: 'Customers browse the menu, add items to the cart and order online.' },
       { title: 'ElNour Scan', kind: 'Home Healthcare · SEO', description: 'A home medical care platform in Alexandria for home X-ray, nursing, lab tests and doctor visits, with service and area pages and a health blog.', result: 'Patients request home care online or on WhatsApp in three short steps.' },
@@ -90,7 +91,6 @@ const en = {
       { title: 'Al-Nasser Group Portal', kind: 'Enterprise Portal', description: 'An internal portal for a leading Kuwaiti retail brand to manage logistics, delivery operations and multi-store workflows.', result: 'One role-based dashboard for logistics, delivery and store operations.' },
       { title: 'Tour Egypt Club', kind: 'Travel Booking Engine', description: 'An interactive travel engine with dynamic tour itineraries, transport reservations and automated quotes.', result: 'Automated quotes and a streamlined UI built to lift engagement and conversions.' },
       { title: 'Al Manarat Al Munira', kind: 'Fleet Management', description: 'A web solution for heavy-equipment and crane hire, service management and engineering project tracking.', result: 'Hire requests, quotes and client notifications handled online instead of by hand.' },
-      { title: 'Eleman EG — Al Eman Contracting', kind: 'Corporate Website · SEO', description: 'An Arabic-first company website presenting general contracting, construction and surveying services across Egypt.', result: 'Bilingual (Arabic RTL + English) with search-friendly metadata and structured business data.' },
     ],
   },
 
