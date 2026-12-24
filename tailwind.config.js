@@ -8,8 +8,8 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#7754e8',
-        secondary: '#0f172a',
+        primary: '#ddaa43',
+        secondary: '#082747',
       },
       animation: {
         'float': 'float 6s ease-in-out infinite',

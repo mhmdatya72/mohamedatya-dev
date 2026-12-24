@@ -53,8 +53,6 @@ const en = {
       { value: '1,000+', label: 'Concurrent users served' },
       { value: '−30%', label: 'API response time' },
     ],
-    floatStat: 'faster API responses',
-    live: '7 platforms live in production',
     imgAlt: 'Mohamed Atya Hawash, Laravel and Vue.js developer, working at his desk',
   },
 

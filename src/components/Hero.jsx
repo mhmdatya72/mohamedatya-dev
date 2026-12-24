@@ -73,16 +73,7 @@ const Hero = () => {
         </div>
 
         <motion.div initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, delay: 0.15 }} className="hero-visual">
-          <div className="portrait-ring" aria-hidden="true" />
           <div className="portrait"><img src="/mohamed-atya-workspace.webp" alt={h.imgAlt} width="900" height="1125" fetchPriority="high" decoding="async" /></div>
-          <div className="float float-stat">
-            <div><b className="ltr-num">−30%</b><small>{h.floatStat}</small></div>
-          </div>
-          <div className="float float-browser" aria-hidden="true" dir="ltr">
-            <div className="bar"><i /><i /><i /><span>cordiana-sys.com</span></div>
-            <img src="/project-cordiana.webp" alt="" width="1200" height="750" decoding="async" />
-          </div>
-          <div className="float float-live"><i className="pulse" /> {h.live}</div>
         </motion.div>
       </div>
     </section>

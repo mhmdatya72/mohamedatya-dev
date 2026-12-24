@@ -90,4 +90,4 @@ export const buildProjectMetadata = (lang, project) => {
   }
 }
 
-export const siteViewport = { themeColor: '#08080f' }
+export const siteViewport = { themeColor: '#082747' }

@@ -1,8 +1,6 @@
 import Hero from './Hero'
-import TechStrip from './TechStrip'
 import Services from './Services'
 import Projects from './Projects'
-import Stats from './Stats'
 import Process from './Process'
 import About from './About'
 import Skills from './Skills'
@@ -20,10 +18,8 @@ const HomePage = ({ t }) => (
     <PageEffects />
     <main>
       <Hero />
-      <TechStrip label={t.common.techAria} />
       <Services />
       <Projects />
-      <Stats />
       <Process />
       <About />
       <Skills />

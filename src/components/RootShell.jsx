@@ -25,7 +25,6 @@ const RootShell = ({ dict, children }) => (
       <ThemeProvider>
         <LangProvider dict={dict}>
           <div className="relative min-h-screen overflow-x-hidden">
-            <div className="backdrop" aria-hidden="true"><div className="backdrop-grid" /></div>
             <ScrollProgress />
             <Navbar />
             {children}

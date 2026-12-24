@@ -23,8 +23,8 @@ export const whatsappLink = (text) =>
 export const NAV_IDS = ['services', 'work', 'process', 'about', 'experience', 'contact']
 
 // Every section in page order; sections without a nav entry map to the nav item they belong under.
-export const SECTION_IDS = ['home', 'services', 'work', 'results', 'process', 'about', 'skills', 'experience', 'faq', 'contact']
-export const NAV_PARENT = { results: 'work', skills: 'about', faq: 'experience' }
+export const SECTION_IDS = ['home', 'services', 'work', 'process', 'about', 'skills', 'experience', 'faq', 'contact']
+export const NAV_PARENT = { skills: 'about', faq: 'experience' }
 
 const trimSlash = (path) => (path.length > 1 ? path.replace(/\/$/, '') : path)
 
