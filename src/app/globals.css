@@ -312,6 +312,8 @@ textarea.field-input { min-height: 130px; resize: vertical; }
 .kind:hover { border-color: var(--accent); color: var(--ink); }
 .kind[aria-pressed="true"] { border-color: transparent; background: var(--btn-bg); color: var(--btn-ink); }
 .form-note { color: var(--muted); font-size: .78rem; text-align: center; }
+.form-actions { display: grid; gap: .6rem; grid-template-columns: 1fr; } .form-actions .btn { white-space: nowrap; }
+@media (min-width: 520px) { .form-actions { grid-template-columns: 1fr 1fr; } }
 .sent { display: flex; align-items: center; gap: .7rem; padding: .85rem 1rem; border-radius: 12px; border: 1px solid color-mix(in srgb, #2fd47a 40%, transparent); background: color-mix(in srgb, #2fd47a 10%, transparent); font-size: .88rem; font-weight: 600; }
 .sent svg { flex: none; color: #2fd47a; }
 @media (min-width: 960px) { .cta-panel { grid-template-columns: 1fr 1fr; align-items: center; gap: 3.5rem; } }

@@ -6,6 +6,7 @@ import Navbar from './Navbar'
 import Footer from './Footer'
 import BackToTop from './BackToTop'
 import ScrollProgress from './ScrollProgress'
+import { Analytics } from '@vercel/analytics/next'
 
 const latin = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800'], display: 'swap', variable: '--font-jakarta' })
 const arabic = Cairo({ subsets: ['arabic', 'latin'], weight: ['400', '500', '600', '700', '800'], display: 'swap', variable: '--font-cairo' })
@@ -33,6 +34,7 @@ const RootShell = ({ dict, children }) => (
           </div>
         </LangProvider>
       </ThemeProvider>
+      <Analytics />
     </body>
   </html>
 )

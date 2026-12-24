@@ -17,6 +17,11 @@ export const projects = [
   },
   {
     title: 'Cordiana ERP System',
+    role: [
+      'Built the enterprise management system as a scalable, modular platform',
+      'Designed the modules for sales, HR and reporting workflows',
+      'Integrated RESTful APIs and enforced role-based access control (RBAC)',
+    ],
     description: 'All-in-One Enterprise Business Management Platform. A comprehensive Cloud ERP solution featuring Sales CRM, POS, HR & Payroll, Financial Accounting, and Electronic Invoicing with modular Eloquent schemas and RESTful API endpoints.',
     image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
     technologies: ['Laravel', 'PHP 8+', 'MySQL', 'Vue.js', 'Bootstrap', 'RESTful APIs'],
@@ -34,6 +39,11 @@ export const projects = [
   },
   {
     title: 'Mountain Lakes Bagels',
+    role: [
+      'Built the full online ordering platform through Invasso (USA), with companion iOS and Android apps',
+      'Developed the dynamic menu, cart, customer accounts and offers',
+      'Implemented delivery and takeaway ordering with business-hours and cutoff rules, plus catering orders, on RESTful APIs shared by web and mobile',
+    ],
     description: 'Online ordering website for Mountain Lakes Bagels, a bagel shop in New Jersey. Customers browse the menu by category, add items to the cart and order online, with featured items, offers and search.',
     image: '/project-mlbagels.webp',
     technologies: ['Online Ordering', 'Menu Management', 'Cart & Checkout', 'Customer Accounts'],
@@ -84,6 +94,11 @@ export const projects = [
   },
   {
     title: 'One Step Industrial',
+    role: [
+      'Delivered the B2B e-commerce platform with product and order management workflows',
+      'Optimized database performance for a 35% speed increase and lower response latency',
+      'Designed an analytics-driven admin dashboard that cut stock discrepancies by 40%',
+    ],
     description: 'B2B E-Commerce & Equipment Supply Platform. A scalable B2B industrial marketplace supporting multi-category product hierarchies, dynamic machinery quote requests, and customized back-office dashboards.',
     image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
     technologies: ['Laravel', 'MySQL', 'Vue.js', 'Bootstrap', 'RESTful APIs'],
@@ -101,6 +116,10 @@ export const projects = [
   },
   {
     title: 'Tour Egypt Club',
+    role: [
+      'Developed the advanced filtering and reservation logic behind booking operations',
+      'Improved system performance by 30%, reducing load times',
+    ],
     description: 'Travel & Tourism Booking Engine. An interactive travel engine featuring dynamic tour itineraries, transport reservations, automated quote systems, and optimized UI components.',
     image: 'https://images.unsplash.com/photo-1473448912268-2022ce9509d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
     technologies: ['Laravel', 'MySQL', 'Vue.js', 'Bootstrap'],
@@ -118,6 +137,10 @@ export const projects = [
   },
   {
     title: 'Al Manarat Al Munira',
+    role: [
+      'Built the platform for equipment hire, service management and engineering project tracking',
+      'Implemented secure backend workflows for service requests, automated client notifications and quotes',
+    ],
     description: 'Heavy Equipment & Crane Fleet Management Platform. An enterprise web solution for industrial equipment hire, service management, and engineering project tracking with secure backend workflows.',
     image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
     technologies: ['Laravel', 'MySQL', 'Vue.js', 'Bootstrap'],
@@ -135,6 +158,11 @@ export const projects = [
   },
   {
     title: 'Taggz App',
+    role: [
+      'Developed high-performance backend APIs for the event-driven platform',
+      'Designed the media processing pipelines and role-based access workflows',
+      'Implemented secure authentication and scalable API infrastructure',
+    ],
     description: 'AI-Powered Event Photo Matching Platform. Backend APIs and media processing workflows for an AI-driven event platform that matches and distributes event photos to attendees via facial recognition.',
     image: 'https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
     technologies: ['Laravel', 'PHP 8+', 'MySQL', 'RESTful APIs', 'Media Processing'],
@@ -152,6 +180,10 @@ export const projects = [
   },
   {
     title: 'Al-Nasser Group Portal',
+    role: [
+      'Led development of the enterprise portal, raising operational efficiency by 25%',
+      'Implemented RBAC, multi-tenant architecture and optimized reporting for operational teams',
+    ],
     description: 'Enterprise Retail Operations & Delivery Dashboard. An enterprise internal portal for Al-Nasser (leading Kuwaiti retail brand) to manage logistics, delivery operations, and multi-store workflows.',
     image: '/alnasser-brand.webp',
     technologies: ['Laravel', 'MySQL', 'Vue.js', 'Bootstrap'],

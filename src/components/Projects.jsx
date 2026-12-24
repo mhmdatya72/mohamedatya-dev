@@ -19,7 +19,7 @@ const meta = [
   { slug: 'taggz-app', image: '/project-taggz.webp', stack: ['Laravel', 'REST APIs', 'Media processing'], demo: 'https://taggz.app/', country: 'Egypt' },
   { slug: 'al-nasser-group-portal', image: '/alnasser-brand.webp', stack: ['Laravel', 'Vue.js', 'RBAC'], demo: 'https://alnasser.themok.company/', country: 'Kuwait' },
   { slug: 'tour-egypt-club', image: '/project-tour.webp', stack: ['Laravel', 'Vue.js', 'MySQL'], demo: 'https://touregyptclub.com/', country: 'Egypt' },
-  { slug: 'al-manarat-al-munira', image: '/project-almanarat.webp', stack: ['Laravel', 'Vue.js', 'MySQL'], demo: 'https://almanratalmonerah.com/', country: 'Egypt' },
+  { slug: 'al-manarat-al-munira', image: '/project-almanarat.webp', stack: ['Laravel', 'Vue.js', 'MySQL'], demo: 'https://almanratalmonerah.com/', country: 'Egypt', featured: true },
 ]
 
 const Projects = () => {

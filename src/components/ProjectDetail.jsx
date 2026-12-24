@@ -60,6 +60,17 @@ const ProjectDetail = ({ slug }) => {
           ))}
         </dl>
 
+        {project.role?.length > 0 && (
+          <section className="pd-section">
+            <h2>{d.role}</h2>
+            <ul className="pd-features">
+              {project.role.map((item) => (
+                <li key={item} className="card"><FaCheckCircle size={15} /><span>{item}</span></li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         <section className="pd-section">
           <h2>{d.features}</h2>
           <ul className="pd-features">

@@ -12,6 +12,7 @@ const Contact = () => {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' })
   const [kindIndex, setKindIndex] = useState(0)
   const [isSubmitted, setIsSubmitted] = useState(false)
+  const [sentVia, setSentVia] = useState('whatsapp')
   const timer = useRef(null)
 
   useEffect(() => () => clearTimeout(timer.current), [])
@@ -20,6 +21,7 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault()
+    const viaEmail = e.nativeEvent?.submitter?.value === 'email'
     const body = [
       c.wa.heading,
       `${c.wa.name}: ${formData.name}`,
@@ -29,8 +31,13 @@ const Contact = () => {
       `${c.wa.message}:`,
       formData.message,
     ].join('\n')
-    const win = window.open(whatsappLink(body), '_blank')
-    if (win) win.opener = null
+    if (viaEmail) {
+      window.location.href = `mailto:${PERSON.email}?subject=${encodeURIComponent(`${c.kinds[kindIndex]} · ${formData.name}`)}&body=${encodeURIComponent(body)}`
+    } else {
+      const win = window.open(whatsappLink(body), '_blank')
+      if (win) win.opener = null
+    }
+    setSentVia(viaEmail ? 'email' : 'whatsapp')
     setIsSubmitted(true)
     clearTimeout(timer.current)
     timer.current = setTimeout(() => setIsSubmitted(false), 7000)
@@ -67,7 +74,7 @@ const Contact = () => {
             <h3>{c.formTitle}</h3>
             {isSubmitted && (
               <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} className="sent" role="status">
-                <FaCheckCircle size={18} /> {c.sent}
+                <FaCheckCircle size={18} /> {sentVia === 'email' ? c.sentEmail : c.sent}
               </motion.div>
             )}
             <div>
@@ -88,7 +95,10 @@ const Contact = () => {
               <label htmlFor="message">{c.message}</label>
               <textarea id="message" name="message" required rows={5} value={formData.message} onChange={handleInputChange} className="field-input" placeholder={c.messagePh} />
             </div>
-            <button type="submit" className="btn btn-primary"><FaWhatsapp size={18} /> {c.submit}</button>
+            <div className="form-actions">
+              <button type="submit" name="via" value="whatsapp" className="btn btn-primary"><FaWhatsapp size={18} /> {c.submit}</button>
+              <button type="submit" name="via" value="email" className="btn btn-ghost"><FaEnvelope size={16} /> {c.submitEmail}</button>
+            </div>
             <p className="form-note">{c.note}</p>
           </form>
         </motion.div>

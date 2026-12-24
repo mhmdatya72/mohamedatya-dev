@@ -7,7 +7,7 @@ export const PERSON = {
   email: 'mohamedatya563@gmail.com',
   phone: '+20 109 838 6972',
   phoneHref: 'tel:+201098386972',
-  locationHref: 'https://maps.google.com/?q=Smouha,Alexandria,Egypt',
+  locationHref: 'https://maps.google.com/?q=Kafr+El-Dawar,Beheira,Egypt',
 }
 
 export const SOCIAL_URLS = {
