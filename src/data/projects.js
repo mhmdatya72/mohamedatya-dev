@@ -49,6 +49,40 @@ export const projects = [
     country: 'USA',
   },
   {
+    title: 'ElNour Scan',
+    description: 'Home medical care platform in Alexandria. Patients request home X-ray, ultrasound and echo, home nursing, lab tests and doctor visits online or on WhatsApp, with service pages, covered areas and a health blog.',
+    image: '/project-elnourscan.webp',
+    technologies: ['Laravel', 'Arabic RTL', 'English', 'Technical SEO'],
+    features: [
+      'Online service request flow: choose the service, describe the case and area, confirm the details',
+      'Dedicated pages for each service: home X-ray, ultrasound, echo, nursing, lab tests and doctor visits',
+      'Covered-areas pages, health articles and an FAQ',
+      'Arabic-first with an English version, structured data and local SEO for Alexandria',
+      'One-tap call and WhatsApp ordering'
+    ],
+    github: 'https://github.com/mhmdatya72',
+    demo: 'https://elnourscan.com/',
+    status: 'Live',
+    country: 'Egypt',
+  },
+  {
+    title: 'SeaNova Trips',
+    description: 'Tour booking website for Red Sea excursions in Hurghada: dolphin trips, island tours, snorkeling, a semi-submarine and desert safaris, in five languages with online booking.',
+    image: '/project-seanova.webp',
+    technologies: ['Laravel', 'Bootstrap', 'Multilingual', 'SEO'],
+    features: [
+      'Catalog of excursions, each with its own detail page and prices',
+      'Online booking form and WhatsApp enquiries',
+      'Five languages: English, Arabic, Russian, Polish and German',
+      'Blog, photo gallery and guest reviews',
+      'Search-friendly pages with hreflang and structured data'
+    ],
+    github: 'https://github.com/mhmdatya72',
+    demo: 'https://seanovatrips.com/',
+    status: 'Live',
+    country: 'Egypt',
+  },
+  {
     title: 'One Step Industrial',
     description: 'B2B E-Commerce & Equipment Supply Platform. A scalable B2B industrial marketplace supporting multi-category product hierarchies, dynamic machinery quote requests, and customized back-office dashboards.',
     image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
