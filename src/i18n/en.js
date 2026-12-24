@@ -6,19 +6,19 @@ const en = {
 
   meta: {
     siteName: 'Mohamed Atya Hawash',
-    title: 'Mohamed Atya Hawash | Laravel & Vue.js Developer for ERP, SaaS & SEO',
-    description: 'Laravel, Vue.js, React & Next.js engineer building ERP systems, SaaS platforms, WordPress and SEO-ready websites. See 7 live projects and start yours.',
+    title: 'Mohamed Atya Hawash | Senior Laravel & Full Stack Engineer',
+    description: 'Senior Laravel & Full Stack engineer and team lead. 4+ years shipping ERPs, SaaS products and booking platforms for clients in Egypt, Kuwait and the USA. Open to full-time roles and freelance projects.',
     keywords: ['Mohamed Atya Hawash', 'Laravel developer', 'Vue.js developer', 'React developer', 'Next.js developer', 'WordPress developer', 'PHP developer', 'ERP development', 'SaaS development', 'SEO-friendly websites', 'Egypt'],
     projectsTitle: 'All Projects | Mohamed Atya Hawash — Laravel & Vue.js Developer',
     projectsDescription: 'Browse every live project by Mohamed Atya Hawash: ERP systems, SaaS platforms, B2B marketplaces, e-commerce stores and SEO-ready company websites.',
-    ogAlt: 'Mohamed Atya Hawash — Software your business can rely on',
+    ogAlt: 'Mohamed Atya Hawash — Senior Laravel & Full Stack Engineer',
     notFoundTitle: 'Page not found | Mohamed Atya Hawash',
   },
 
   common: {
     startProject: 'Start a project',
     startYourProject: 'Start your project',
-    whatsappMsg: 'Hi Mohamed, I would like to discuss a project.',
+    whatsappMsg: 'Hi Mohamed, I found your portfolio and would like to talk.',
     chatWithMe: 'Chat with me',
     chatAria: 'Chat on WhatsApp',
     backToTop: 'Back to top',
@@ -39,27 +39,27 @@ const en = {
   },
 
   hero: {
-    badge: 'Open to hire and new projects',
-    h1a: "Fast, secure web systems, ",
-    h1b: "from idea to launch.",
-    roles: ['Full Stack Developer', 'Laravel & Vue.js Architect', 'SEO-Friendly Web Builds', 'Software Engineer'],
-    sub: "An ERP, a SaaS platform or a website that ranks on Google, built with Laravel, Vue.js, React & Next.js. Fast, secure and ready to scale, from the first call to launch, backed by 4+ years and 25+ delivered projects.",
-    primary: 'Start your project',
-    secondary: 'See live work',
-    cv: 'Download CV',
+    badge: 'Team Lead at Cord Digital · Open to full-time roles & freelance',
+    h1a: "Senior Laravel engineer. ",
+    h1b: "Systems businesses run on.",
+    roles: ['Cloud ERP & business systems', 'SaaS platforms', 'Booking & ordering sites', 'APIs & integrations', 'SEO-ready websites'],
+    sub: "4+ years shipping production software with Laravel, Vue.js and Next.js: cloud ERPs, SaaS products and booking platforms for clients in Egypt, Kuwait and the USA. Today leading a development team, and open to full-time roles and selected freelance projects.",
+    primary: 'Start a project',
+    secondary: 'See 10 live projects',
+    cv: 'Hiring? Download CV',
     proof: [
-      { value: '4+', label: 'Years building' },
-      { value: '25+', label: 'Projects delivered' },
-      { value: '1,000+', label: 'Concurrent users served' },
-      { value: '−30%', label: 'API response time' },
+      { value: '4+', label: 'Years in production' },
+      { value: '25+', label: 'Projects shipped' },
+      { value: '3', label: 'Countries: Egypt, Kuwait, USA' },
+      { value: '12,000+', label: 'Accounts on one platform' },
     ],
     imgAlt: 'Mohamed Atya Hawash, Laravel and Vue.js developer, working at his desk',
   },
 
   services: {
-    eyebrow: 'What you get',
-    title: { pre: 'Services built around ', accent: 'your business goals', post: '' },
-    lead: "Five ways to turn a technical challenge into software that works for your business every day.",
+    eyebrow: 'What I build',
+    title: { pre: 'Software that ', accent: 'pays for itself', post: '' },
+    lead: "Less manual work, faster systems, more customers finding you online. Pick the problem; the right build follows.",
     link: 'Discuss this',
     items: [
       { title: "Business Platforms & ERP", description: "One cloud system that connects sales, HR, inventory and finance — so your team stops juggling spreadsheets and disconnected tools.", details: ["ERP workflows, CRM & POS","Inventory, HR and finance","Role-based access & e-invoicing"] },
@@ -73,7 +73,7 @@ const en = {
   work: {
     eyebrow: 'Selected work',
     title: { pre: 'Live projects, ', accent: 'real results', post: '' },
-    lead: 'Real systems used by real businesses every day. Each one is live — open them and see for yourself.',
+    lead: 'Not mockups. Every project below is live and used by real customers today. Open any of them and judge the work yourself.',
     live: 'Live',
     visit: 'Visit live site',
     ctaText: '25+ projects delivered — enterprise systems, e-commerce, client websites and more.',
@@ -102,21 +102,21 @@ const en = {
   },
 
   process: {
-    eyebrow: 'How we work',
-    title: { pre: 'From idea to ', accent: 'production', post: ' in four steps' },
-    lead: 'A simple, transparent workflow that keeps you informed from the first call to launch day.',
+    eyebrow: 'How a project runs',
+    title: { pre: 'From first call to ', accent: 'launch', post: ' in four steps' },
+    lead: 'You always know what is being built, what comes next and when it ships.',
     steps: [
-      { title: 'Discover & scope', text: "We talk through your goals, users and constraints, then turn them into a clear scope, priorities and a realistic plan.", out: 'Scope & plan' },
-      { title: 'Architect & design', text: "The data model, API and system architecture are designed so the product scales and stays secure as it grows.", out: 'Architecture' },
-      { title: 'Build in iterations', text: 'Agile delivery with regular demos, code reviews and testing, so you see working software early and often.', out: 'Working releases' },
-      { title: 'Launch & support', text: 'Deployment, SSL, performance tuning and hand-over — then ongoing support as your product evolves.', out: 'Stable launch' },
+      { title: 'Discover & scope', text: "Your goals, users and constraints become a clear scope, priorities and a realistic timeline before any code is written.", out: 'Scope & plan' },
+      { title: 'Architect & design', text: "The data model, API and architecture are designed up front, so the product stays fast and secure as it grows.", out: 'Architecture' },
+      { title: 'Build in iterations', text: 'Short cycles with regular demos, code reviews and tests. You see working software early, not just at the end.', out: 'Working releases' },
+      { title: 'Launch & support', text: 'Deployment, SSL, performance tuning and a clean hand-over, then support as the product evolves.', out: 'Stable launch' },
     ],
   },
 
   about: {
-    eyebrow: "Why clients choose Mohamed",
+    eyebrow: "Why work with Mohamed",
     title: { pre: 'An engineer who thinks like ', accent: 'a business partner', post: '' },
-    lead: "Complex business needs, turned into software that scales.",
+    lead: "For clients, a partner who cares about the outcome. For teams, a lead who ships and raises the bar.",
     copy: [
       "Mohamed Atya Hawash is a Senior Full Stack Laravel developer with **4+ years** of experience architecting and scaling web applications, cloud ERPs and SaaS platforms with PHP 8+, Laravel, MySQL, Vue.js and RESTful APIs — plus the SEO know-how to make them easy to find.",
       "From requirements to deployment, every project follows a clear Agile process, backed by a proven record of faster backends and on-time delivery of complex B2B and enterprise solutions.",
@@ -147,8 +147,8 @@ const en = {
 
   experience: {
     eyebrow: 'Experience',
-    title: { pre: 'Trusted by businesses ', accent: 'across industries', post: '' },
-    lead: 'Six roles across agencies, product companies and freelance work — always focused on shipping software that holds up in production.',
+    title: { pre: 'From developer to ', accent: 'team lead', post: '' },
+    lead: 'Six roles across agencies, product companies and US freelance work. Today leading a team at Cord Digital: code reviews, planning and on-time delivery.',
     showMore: 'Show earlier experience ({n} more)',
     showLess: 'Show less',
     jobs: [
@@ -214,34 +214,35 @@ const en = {
 
   faq: {
     eyebrow: 'FAQ',
-    title: { pre: 'Questions clients ', accent: 'ask first', post: '' },
+    title: { pre: 'Questions people ', accent: 'ask first', post: '' },
     items: [
       { q: 'What kind of projects do you take on?', a: 'Custom ERP and business systems, SaaS platforms, backend APIs and integrations, SEO-ready websites, and performance rescues for slow or fragile systems.' },
       { q: 'Can you work on an existing project?', a: "Yes. Existing Laravel systems can be optimized (queries, caching, architecture), and a codebase from another developer can be reviewed, stabilized and extended." },
       { q: 'Which technologies do you use?', a: 'Laravel, PHP 8+, MySQL, Vue.js, React and Next.js, REST APIs, plus deployment on AWS, VPS or cPanel with SSL and domain setup.' },
       { q: 'Do you also handle SEO and deployment?', a: "Yes. Technical and on-page SEO, Core Web Vitals tuning, Arabic/English builds and the full launch — hosting, SSL and hand-over — are all part of how projects are delivered." },
       { q: 'How do we get started?', a: "Send a short brief through the form or WhatsApp. After a call or chat about your goals and scope, you receive a proposed approach and clear next steps." },
-      { q: 'Do you work with clients outside Egypt?', a: "Yes — platforms have been delivered for clients in Egypt and Kuwait, with communication over WhatsApp, email and calls." },
+      { q: 'Do you work with clients outside Egypt?', a: "Yes. Projects have been delivered for clients in Egypt, Kuwait and the USA, with communication over WhatsApp, email and video calls." },
+      { q: 'Are you open to a full-time role?', a: "Yes: full-time or contract, remote or on-site. Download the CV from the top of the page, or send a message with the role details." },
     ],
   },
 
   contact: {
     eyebrow: "Let's talk",
-    title: { pre: 'Have a project in mind? ', accent: "Let's build it.", post: '' },
-    lead: "Describe what you want to achieve — an ERP, a SaaS product, a faster website or a stronger backend — and get honest advice and a clear next step.",
+    title: { pre: 'Hiring or have a project? ', accent: "Let's talk.", post: '' },
+    lead: "Share the role or the project: an ERP, a SaaS product, a faster website or a stronger backend. You get a straight answer and a clear next step.",
     whatsapp: 'Chat on WhatsApp',
     channels: { email: 'Email', phone: 'Phone', location: 'Based in' },
     locationValue: 'Smouha, Alexandria, Egypt',
-    formTitle: 'Send a project brief',
+    formTitle: 'Send a message',
     kindLabel: 'What do you need?',
-    kinds: ['ERP / business system', 'SaaS / web app', 'Website + SEO', 'API / backend', 'Something else'],
+    kinds: ['ERP / business system', 'SaaS / web app', 'Website + SEO', 'API / backend', 'Job opportunity', 'Something else'],
     name: 'Full name', namePh: 'Your name',
     email: 'Email address', emailPh: 'you@company.com',
-    message: 'Project details', messagePh: 'What are you building, and what does success look like?',
+    message: 'Details', messagePh: 'The role or the project: what you need and when.',
     submit: 'Continue in WhatsApp',
     note: 'Your message opens in WhatsApp — nothing is stored on this site.',
     sent: 'WhatsApp opened with your message. Press Send there to deliver it.',
-    wa: { heading: 'New project enquiry', name: 'Name', email: 'Email', kind: 'Project type', message: 'Message' },
+    wa: { heading: 'New enquiry from the portfolio', name: 'Name', email: 'Email', kind: 'Topic', message: 'Message' },
   },
 
   footer: {
