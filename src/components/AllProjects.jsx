@@ -1,12 +1,12 @@
 'use client'
 
 import React, { useEffect, useState } from 'react'
-import { motion } from 'framer-motion'
 import Link from 'next/link'
 import { FaArrowLeft, FaArrowUp, FaCheckCircle, FaArrowRight } from 'react-icons/fa'
 import { goToSection } from '../data/site'
 import { allProjects, CATEGORIES, localizeProject, projectPath } from '../data/projectIndex'
 import { useT, Heading } from '../i18n/LangProvider'
+import Tilt from './Tilt'
 
 const sections = CATEGORIES.map((key) => ({ key, items: allProjects.filter((project) => project.category === key) }))
 
@@ -16,7 +16,8 @@ const ProjectCard = ({ project, index, t, lang }) => {
   const country = p.countries[project.country] || project.country
 
   return (
-    <motion.article
+    <Tilt
+      as="article"
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.1 }}
@@ -50,7 +51,7 @@ const ProjectCard = ({ project, index, t, lang }) => {
           )}
         </div>
       </div>
-    </motion.article>
+    </Tilt>
   )
 }
 

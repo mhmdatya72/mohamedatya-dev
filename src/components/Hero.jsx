@@ -6,6 +6,7 @@ import { FaArrowRight, FaDownload, FaGithub, FaLinkedin, FaFacebook, FaWhatsapp,
 import { SiReact, SiNextdotjs } from 'react-icons/si'
 import { SOCIAL_URLS, whatsappLink } from '../data/site'
 import { useT } from '../i18n/LangProvider'
+import Tilt from './Tilt'
 
 const stack = [
   { name: 'Laravel', icon: FaLaravel },
@@ -73,7 +74,7 @@ const Hero = () => {
         </div>
 
         <motion.div initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, delay: 0.15 }} className="hero-visual">
-          <div className="portrait"><img src="/mohamed-atya-workspace.webp" alt={h.imgAlt} width="900" height="1125" fetchPriority="high" decoding="async" /></div>
+          <Tilt className="portrait" max={7}><img src="/mohamed-atya-workspace.webp" alt={h.imgAlt} width="900" height="1125" fetchPriority="high" decoding="async" /></Tilt>
         </motion.div>
       </div>
     </section>

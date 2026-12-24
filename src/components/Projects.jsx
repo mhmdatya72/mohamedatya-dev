@@ -1,10 +1,10 @@
 'use client'
 
 import React from 'react'
-import { motion } from 'framer-motion'
 import Link from 'next/link'
 import { FaArrowRight, FaArrowUp, FaCheckCircle } from 'react-icons/fa'
 import SectionHead from './SectionHead'
+import Tilt from './Tilt'
 import { useT, Heading } from '../i18n/LangProvider'
 import { projectPath } from '../data/projectIndex'
 
@@ -35,7 +35,9 @@ const Projects = () => {
           {w.items.map((project, index) => {
             const m = meta[index]
             return (
-              <motion.article
+              <Tilt
+                as="article"
+                max={m.featured ? 3 : 6}
                 key={m.demo}
                 initial={{ opacity: 0, y: 28 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -61,7 +63,7 @@ const Projects = () => {
                     <a href={m.demo} target="_blank" rel="noopener noreferrer" className="project-link">{w.visit} <FaArrowUp size={12} style={{ transform: 'rotate(45deg)' }} /></a>
                   </div>
                 </div>
-              </motion.article>
+              </Tilt>
             )
           })}
         </div>
