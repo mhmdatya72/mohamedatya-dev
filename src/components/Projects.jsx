@@ -10,7 +10,7 @@ import { projectPath } from '../data/projectIndex'
 
 // Technical data per featured project, in the same order as the dictionary items (texts live in i18n).
 const meta = [
-  { slug: 'eleman-eg-al-eman-contracting', image: '/project-eleman-eg.webp', stack: ['Arabic RTL', 'English', 'SEO'], demo: 'https://elemaneg.com/', country: 'Egypt' },
+  { slug: 'eleman-eg-al-eman-contracting', image: '/project-eleman-eg.webp', stack: ['Arabic RTL', 'English', 'SEO'], demo: 'https://elemaneg.com/', country: 'Egypt', featured: true },
   { slug: 'cordiana-erp-system', image: '/project-cordiana.webp', mobileImage: '/mobile-project-cordiana.webp', stack: ['Laravel', 'Vue.js', 'MySQL', 'RBAC', 'REST APIs'], demo: 'https://cordiana-sys.com/', country: 'Egypt', featured: true },
   { slug: 'mountain-lakes-bagels', image: '/project-mlbagels.webp', stack: ['Online Ordering', 'Cart & Checkout', 'Offers'], demo: 'https://mlbagels.com/home', country: 'USA', featured: true },
   { slug: 'elnour-scan', image: '/project-elnourscan.webp', stack: ['Laravel', 'Arabic / English', 'Local SEO'], demo: 'https://elnourscan.com/', country: 'Egypt' },
