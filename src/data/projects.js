@@ -23,7 +23,7 @@ export const projects = [
       'Integrated RESTful APIs and enforced role-based access control (RBAC)',
     ],
     description: 'All-in-One Enterprise Business Management Platform. A comprehensive Cloud ERP solution featuring Sales CRM, POS, HR & Payroll, Financial Accounting, and Electronic Invoicing with modular Eloquent schemas and RESTful API endpoints.',
-    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
+    image: '/project-cordiana.webp',
     technologies: ['Laravel', 'PHP 8+', 'MySQL', 'Vue.js', 'Bootstrap', 'RESTful APIs'],
     features: [
       'Cloud ERP: Sales CRM, POS, HR & Payroll, Financial Accounting, E-Invoicing',
@@ -100,7 +100,7 @@ export const projects = [
       'Designed an analytics-driven admin dashboard that cut stock discrepancies by 40%',
     ],
     description: 'B2B E-Commerce & Equipment Supply Platform. A scalable B2B industrial marketplace supporting multi-category product hierarchies, dynamic machinery quote requests, and customized back-office dashboards.',
-    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
+    image: '/project-onestep.webp',
     technologies: ['Laravel', 'MySQL', 'Vue.js', 'Bootstrap', 'RESTful APIs'],
     features: [
       'Scalable B2B industrial marketplace with multi-category hierarchies',
@@ -121,7 +121,7 @@ export const projects = [
       'Improved system performance by 30%, reducing load times',
     ],
     description: 'Travel & Tourism Booking Engine. An interactive travel engine featuring dynamic tour itineraries, transport reservations, automated quote systems, and optimized UI components.',
-    image: 'https://images.unsplash.com/photo-1473448912268-2022ce9509d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
+    image: '/project-tour.webp',
     technologies: ['Laravel', 'MySQL', 'Vue.js', 'Bootstrap'],
     features: [
       'Dynamic tour itineraries and transport reservations',
@@ -142,7 +142,7 @@ export const projects = [
       'Implemented secure backend workflows for service requests, automated client notifications and quotes',
     ],
     description: 'Heavy Equipment & Crane Fleet Management Platform. An enterprise web solution for industrial equipment hire, service management, and engineering project tracking with secure backend workflows.',
-    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
+    image: '/project-almanarat.webp',
     technologies: ['Laravel', 'MySQL', 'Vue.js', 'Bootstrap'],
     features: [
       'Enterprise solution for industrial equipment hire',
@@ -164,7 +164,7 @@ export const projects = [
       'Implemented secure authentication and scalable API infrastructure',
     ],
     description: 'AI-Powered Event Photo Matching Platform. Backend APIs and media processing workflows for an AI-driven event platform that matches and distributes event photos to attendees via facial recognition.',
-    image: 'https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
+    image: '/project-taggz.webp',
     technologies: ['Laravel', 'PHP 8+', 'MySQL', 'RESTful APIs', 'Media Processing'],
     features: [
       'AI facial recognition photo matching and distribution',

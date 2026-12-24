@@ -311,6 +311,9 @@ textarea.field-input { min-height: 130px; resize: vertical; }
 .kind { padding: .5rem .9rem; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--muted); font-size: .82rem; font-weight: 600; transition: all .2s; }
 .kind:hover { border-color: var(--accent); color: var(--ink); }
 .kind[aria-pressed="true"] { border-color: transparent; background: var(--btn-bg); color: var(--btn-ink); }
+.project-filter { padding: .8rem 0; margin-bottom: .5rem; background: var(--bg); }
+@media (min-width: 720px) { .project-filter { position: sticky; top: 4.5rem; z-index: 5; } }
+.kind-count { opacity: .65; font-weight: 500; margin-inline-start: .25rem; }
 .form-note { color: var(--muted); font-size: .78rem; text-align: center; }
 .form-actions { display: grid; gap: .6rem; grid-template-columns: 1fr; } .form-actions .btn { white-space: nowrap; }
 @media (min-width: 520px) { .form-actions { grid-template-columns: 1fr 1fr; } }

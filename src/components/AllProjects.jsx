@@ -1,14 +1,14 @@
 'use client'
 
-import React, { useEffect } from 'react'
+import React, { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import Link from 'next/link'
 import { FaArrowLeft, FaArrowUp, FaCheckCircle, FaArrowRight } from 'react-icons/fa'
 import { goToSection } from '../data/site'
-import { allProjects, localizeProject, projectPath } from '../data/projectIndex'
+import { allProjects, CATEGORIES, localizeProject, projectPath } from '../data/projectIndex'
 import { useT, Heading } from '../i18n/LangProvider'
 
-const groups = [0, 1, 2].map((group) => allProjects.filter((project) => project.group === group))
+const sections = CATEGORIES.map((key) => ({ key, items: allProjects.filter((project) => project.category === key) }))
 
 const ProjectCard = ({ project, index, t, lang }) => {
   const p = t.projectsPage
@@ -57,6 +57,8 @@ const ProjectCard = ({ project, index, t, lang }) => {
 const AllProjects = () => {
   const { t, lang, homePath } = useT()
   const p = t.projectsPage
+  const [filter, setFilter] = useState('all')
+  const visible = filter === 'all' ? sections : sections.filter((s) => s.key === filter)
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -73,9 +75,16 @@ const AllProjects = () => {
       </header>
 
       <main className="wrap" style={{ position: 'relative', zIndex: 1, paddingBottom: '5rem' }}>
-        {groups.map((items, groupIndex) => (
-          <section key={p.groups[groupIndex].title}>
-            <div className="group-title"><h2>{p.groups[groupIndex].title}</h2><p>{p.groups[groupIndex].note}</p></div>
+        <div className="kinds project-filter" role="group" aria-label={p.filterLabel}>
+          <button type="button" className="kind" aria-pressed={filter === 'all'} onClick={() => setFilter('all')}>{p.all} <span className="kind-count">{allProjects.length}</span></button>
+          {sections.map((s) => (
+            <button key={s.key} type="button" className="kind" aria-pressed={filter === s.key} onClick={() => setFilter(s.key)}>{p.categories[s.key].title} <span className="kind-count">{s.items.length}</span></button>
+          ))}
+        </div>
+
+        {visible.map(({ key, items }) => (
+          <section key={key}>
+            <div className="group-title"><h2>{p.categories[key].title}</h2><p>{p.categories[key].note}</p></div>
             <div className="project-list">
               {items.map((project, index) => <ProjectCard key={project.slug} project={localizeProject(project, lang)} index={index} t={t} lang={lang} />)}
             </div>

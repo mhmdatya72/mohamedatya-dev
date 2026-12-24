@@ -6,7 +6,20 @@ export const slugify = (title) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-'
 
 const groups = [projects, additionalProjects, clientProjects]
 
-export const allProjects = groups.flatMap((items, group) => items.map((p) => ({ ...p, slug: slugify(p.title), group })))
+// Project type, used for the filters on the projects page. Order = order of the sections.
+export const CATEGORIES = ['erp', 'saas', 'commerce', 'booking', 'web']
+const CATEGORY_BY_SLUG = {
+  'cordiana-erp-system': 'erp', 'al-manarat-al-munira': 'erp', 'al-nasser-group-portal': 'erp', 'out-seller-crm': 'erp',
+  'taggz-app': 'saas', 'fans-var': 'saas', 'educhain-learning-management-system': 'saas', 'kemework-marketplace': 'saas', 'kemedar-real-estate-platform': 'saas', 'rightchoice-real-estate': 'saas',
+  'mountain-lakes-bagels': 'commerce', 'one-step-industrial': 'commerce', 'eat': 'commerce', 'zizi-abusalla-fashion': 'commerce', 'scriv-demo-store': 'commerce',
+  'seanova-trips': 'booking', 'tour-egypt-club': 'booking', 'noga-tours-egypt': 'booking', 'elnour-scan': 'booking', 'dr-ahmed-kamal': 'booking',
+}
+
+// Projects without an entry above are company websites.
+export const allProjects = groups.flatMap((items, group) => items.map((p) => {
+  const slug = slugify(p.title)
+  return { ...p, slug, group, category: CATEGORY_BY_SLUG[slug] || 'web' }
+}))
 
 // Arabic overlay (title / description / features) falls back to the English text when a project has no translation.
 export const localizeProject = (project, lang) => (lang === 'ar' ? { ...project, ...(projectsAr[project.title] || {}) } : project)
@@ -21,7 +34,7 @@ export const getRelated = (slug, lang, count = 3) => {
   const current = allProjects.find((p) => p.slug === slug)
   if (!current) return []
   const others = allProjects.filter((p) => p.slug !== slug)
-  const sorted = [...others.filter((p) => p.group === current.group), ...others.filter((p) => p.group !== current.group)]
+  const sorted = [...others.filter((p) => p.category === current.category), ...others.filter((p) => p.category !== current.category)]
   return sorted.slice(0, count).map((p) => localizeProject(p, lang))
 }
 

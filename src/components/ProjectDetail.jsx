@@ -22,7 +22,7 @@ const ProjectDetail = ({ slug }) => {
   if (!project) return null
   const status = p.status[project.status] || project.status
   const country = p.countries[project.country] || project.country
-  const category = p.groups[project.group].title
+  const category = p.categories[project.category].title
   const live = project.demo !== '#'
   const whatsapp = whatsappLink(d.similarMsg.replace('{title}', project.title))
 
